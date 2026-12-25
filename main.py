@@ -354,6 +354,14 @@ def draw():
     c.rect(220,669,160,13,(183,124,85))
     c.outline_rect(220,669,160,13,INK,3)
 
+    # Hanging crescent sign on a bracket at the shop's right edge.
+    c.line(450,470,492,470,INK,4)
+    c.line(492,470,492,492,INK,3)
+    c.circle(492,514,23,GOLD)
+    c.circle(492,514,20,NAVY)
+    c.crescent(490,514,14,GOLD,(6,-3),NAVY)
+    c.sparkle(503,502,5,CREAM,1)
+
     # Two exterior bottle crates and plants.
     crate(c,40,614,88,47)
     bottle(c,52,580,20,38,(92,180,167),True)
